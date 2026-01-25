@@ -1,4 +1,5 @@
 # 🎓 Mentor Performance SQL Analysis
+![Background Image](https://github.com/MadhurDwivedi/Mentor_Performance_SQL_Analysis/blob/main/Background%20Image.png)
 ## 📌 Project Objective
 
 The objective of this project is to analyze mentor and learner performance using SQL by evaluating user submissions, accuracy, consistency, and scoring trends over time.
