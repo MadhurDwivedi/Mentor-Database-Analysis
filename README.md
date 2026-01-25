@@ -16,8 +16,7 @@ This project focuses on understanding user engagement, daily and weekly performa
   - Submission timestamps
   - Usernames
 - Data is analyzed using SQL queries to derive performance metrics and rankings.
-- 🔗 Dataset Link:
-- Dataset Link: <a href="https://github.com/MadhurDwivedi/Mentor_Performance_SQL_Analysis/tree/main/Dataset">Dataset</a>
+- 🔗 Dataset Link: <a href="https://github.com/MadhurDwivedi/Mentor_Performance_SQL_Analysis/tree/main/Dataset">Dataset</a>
 
 ---
 
